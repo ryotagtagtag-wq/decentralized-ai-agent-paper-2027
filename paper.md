@@ -2,7 +2,7 @@
 
 ## Decentralized Protocols and Autonomous AI Agents Shaping the Next-Generation Internet Society
 
-著者: game_ryo (game_ryo)
+著者: game_ryo
 
 ---
 
