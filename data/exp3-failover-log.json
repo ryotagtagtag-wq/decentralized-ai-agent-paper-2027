@@ -1,0 +1,8 @@
+{
+  "experiment": "exp3",
+  "timestamp": "2026-12-06T23:07:23.224047+00:00",
+  "detection_time_sec": 0.0002,
+  "failover_time_sec": 0.1041,
+  "resend_success_rate": 100.0,
+  "node_b_pid": 81971
+}
